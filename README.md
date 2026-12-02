@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0463-island-perimeter](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0463-island-perimeter) |
 | [0645-set-mismatch](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0645-set-mismatch) |
 | [1254-number-of-closed-islands](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/1267-count-servers-that-communicate) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0100-same-tree) |
+| [0463-island-perimeter](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0463-island-perimeter) |
 | [1254-number-of-closed-islands](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -289,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0100-same-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0301-remove-invalid-parentheses) |
+| [0463-island-perimeter](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0463-island-perimeter) |
 | [1096-brace-expansion-ii](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/1267-count-servers-that-communicate) |
@@ -352,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0463-island-perimeter](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0463-island-perimeter) |
 | [1254-number-of-closed-islands](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
