@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0013-roman-to-integer) |
 | [0204-count-primes](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0836-rectangle-overlap) |
@@ -388,4 +389,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3360-stone-removal-game) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
