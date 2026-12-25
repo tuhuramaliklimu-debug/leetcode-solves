@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0836-rectangle-overlap) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0078-subsets) |
 | [0287-find-the-duplicate-number](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0672-bulb-switcher-ii) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0100-same-tree) |
 | [0463-island-perimeter](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -303,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0100-same-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0301-remove-invalid-parentheses) |
 | [0463-island-perimeter](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/1267-count-servers-that-communicate) |
