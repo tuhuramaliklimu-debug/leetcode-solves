@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3727-maximum-alternating-sum-of-squares](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3842-toggle-light-bulbs) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3886-sum-of-sortable-integers) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3942-minimum-operations-to-sort-a-permutation) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3842-toggle-light-bulbs](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3842-toggle-light-bulbs) |
 | [3945-digit-frequency-score](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3945-digit-frequency-score) |
 ## Divide and Conquer
 |  |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3842-toggle-light-bulbs](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3886-sum-of-sortable-integers) |
 ## Counting
 |  |
@@ -393,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/tuhuramaliklimu-debug/linkdin-solves/tree/master/3842-toggle-light-bulbs) |
 ## Brainteaser
 |  |
 | ------- |
